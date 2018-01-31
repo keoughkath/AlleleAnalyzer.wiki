@@ -4,7 +4,7 @@ For this tutorial, we will analyze the gene *BEST1*, a gene that encodes for an 
 
 ### 1.) Download the necessary data.
 
-If you're using ExcisionFinder on your laptop, you won't want or need the entire database for all genes in the human genome, so you can just download what you need. *BEST1* is on chromosome 11, so we can go [download the necessary files only for chromosome 11](filepath). For simplicity, create a directory (`mkdir best1_ef_dat`) that you can use to keep it all in one place.
+If you're using ExcisionFinder on your laptop, you won't want or need the entire database for all genes in the human genome, so you can just download what you need. *BEST1* is on chromosome 11, so we can go download the necessary files only for chromosome 11. For simplicity, create a directory (`mkdir best1_ef_dat`) that you can use to keep it all in one place.
 
 The files you will need to have downloaded are: 
 
