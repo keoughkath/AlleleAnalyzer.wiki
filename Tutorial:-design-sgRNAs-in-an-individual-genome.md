@@ -17,7 +17,7 @@ For this tutorial we'll explore the gene MFN2 (on chromosome 1) in the genome of
 3. Download the data you'll need into this new folder.
 
 `cd mfn2_ef`
-`wget http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/'
+`wget ht&#8203;http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/'
 
 2. Move out of that directory, and clone the ExcisionFinder repo.
 
