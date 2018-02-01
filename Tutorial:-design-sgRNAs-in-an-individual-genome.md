@@ -41,7 +41,7 @@ _**end of optional section**_
 
 `cd ExcisionFinder/scripts/`
 
-5. Find all the allele-specific sgRNAs for your locus of interest, in this case MFN2. The locus information is from (NCBI)[https://www.ncbi.nlm.nih.gov/gene/9927].
+5. Find all the allele-specific sgRNAs for your locus of interest, in this case MFN2. The locus information is from [NCBI](https://www.ncbi.nlm.nih.gov/gene/9927).
 
 `python gen_sgRNAs.py ../../mfn2_ef/chr1_gens.hdf5 1:11980181-12013515 ../../mfn2_ef/hg38_pams/ ../../mfn2_ef/hg38_chr1.fa ../../mfn2_ef/wtc_hg38_mfn2 SpCas9 20`
 
