@@ -19,7 +19,7 @@ _You can get all of these using conda and/or pip._
 3. Download the data you'll need into this new folder.
 
 `cd mfn2_ef`
-`wget http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/'
+`wget http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/`
 
 2. Move out of that directory, and clone the ExcisionFinder repo.
 
