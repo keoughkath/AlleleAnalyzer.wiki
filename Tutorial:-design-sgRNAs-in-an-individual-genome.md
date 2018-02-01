@@ -16,7 +16,7 @@ _You can get all of these using conda and/or pip._
 
 `mkdir mfn2_ef`
 
-3. Download the data you'll need into this new folder.
+3. Download the data you'll need into this new folder. If you don't have wget, [this StackOverflow answer](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra) will help. 
 
 `cd mfn2_ef`
 
