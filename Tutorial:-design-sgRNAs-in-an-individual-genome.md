@@ -1,7 +1,7 @@
 *Requirements*
 
 *python >= 3.4 pandas >= 0.21.0 numpy >= 1.13.3 docopt >= 0.6.2 pyfaidx >= 0.5.1 regex Bio re
-*bcftools >= 1.5
+*bcftools >= 1.5 ** this is optional - you can also use the pre-generated version of files for this tutorial
 *VCF/BCF file for your individual of interest
 
 You can get all of these using conda and/or pip.
@@ -10,21 +10,35 @@ For this tutorial we'll explore the gene MFN2 (on chromosome 1) in the genome of
 
 1. Navigate to a directory where you want to keep the ExcisionFinder tools.
 
-2. Clone the ExcisionFinder repo.
+2. Make a directory to keep the materials for this tutorial. We're going to analyze the gene MFN2, so we'll name it after that.
 
+`mkdir mfn2_ef`
+
+3. Download the data you'll need into this new folder.
+
+`cd mfn2_ef`
+`wget http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/'
+
+2. Move out of that directory, and clone the ExcisionFinder repo.
+
+`cd ..`
 `git clone https://github.com/keoughkath/ExcisionFinder.git`
+
+**optional**: skip this if you want to use the pre-generated file and not use bcftools
 
 3. Navigate into this folder, specifically into the preprocessing directory.
 
 `cd ExcisionFinder/preprocessing/generate_gens_dfs/`
 
-4. Generate a gens df for your genome / chromosome of interest. 
+4. Generate a gens df for your genome / chromosome of interest and navigate back out. 
 
 `bash get_chr_tables.sh ../../../mfn2_ef/data/wtc_grch38_chr1.vcf.gz 1 ../../../mfn2_ef`
+`cd ../../`
 
+**end of optional section**
 6. Navigate to the scripts directory.
 
-`cd ../../scripts/`
+`cd ExcisionFinder/scripts/`
 
 5. Find all the allele-specific sgRNAs for your locus of interest, in this case MFN2. The locus information is from (NCBI)[https://www.ncbi.nlm.nih.gov/gene/9927].
 
