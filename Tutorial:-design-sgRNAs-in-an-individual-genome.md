@@ -1,8 +1,8 @@
 # Requirements
 
-*python >= 3.4 pandas >= 0.21.0 numpy >= 1.13.3 docopt >= 0.6.2 pyfaidx >= 0.5.1 regex Bio re
-*bcftools >= 1.5 ** this is optional - you can also use the pre-generated version of files for this tutorial
-*VCF/BCF file for your individual of interest
+* python >= 3.4 pandas >= 0.21.0 numpy >= 1.13.3 docopt >= 0.6.2 pyfaidx >= 0.5.1 regex Bio re
+* bcftools >= 1.5 _this is optional - you can also use the pre-generated version of files for this tutorial_
+* VCF/BCF file for your individual of interest
 
 _You can get all of these using conda and/or pip._
 
