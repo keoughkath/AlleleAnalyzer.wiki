@@ -20,7 +20,7 @@ _You can get all of these using conda and/or pip._
 
 `cd mfn2_ef`
 
-`wget wget -r -np -R "index.html*" http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/`
+`wget -r -np -nH --cut-dirs=3 -R "index.html*" http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/`
 
 2. Move out of that directory, and clone the ExcisionFinder repo.
 
