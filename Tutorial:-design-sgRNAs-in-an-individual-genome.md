@@ -52,4 +52,4 @@ _**end of optional section**_
 
 6. Use another script to generate an IGV-friendly file.
 
-`python make_pretty_igv.py ../../mfn2_ef/wtc_hg38_mfn2_guides.tsv ./../mfn2_vars_hg38.txt ./../mfn2_as_igv.bed`
+`python make_pretty_igv.py ../../mfn2_ef/wtc_hg38_mfn2_guides.tsv ../../mfn2_ef/mfn2_vars_hg38.txt ../../mfn2_ef/mfn2_as_igv.bed`
