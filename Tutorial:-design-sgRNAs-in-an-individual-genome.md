@@ -19,11 +19,13 @@ _You can get all of these using conda and/or pip._
 3. Download the data you'll need into this new folder.
 
 `cd mfn2_ef`
+
 `wget http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/`
 
 2. Move out of that directory, and clone the ExcisionFinder repo.
 
 `cd ..`
+
 `git clone https://github.com/keoughkath/ExcisionFinder.git`
 
 _**optional**: skip this if you want to use the pre-generated file and not use bcftools_
@@ -35,6 +37,7 @@ _**optional**: skip this if you want to use the pre-generated file and not use b
 4. Generate a gens df for your genome / chromosome of interest and navigate back out. 
 
 `bash get_chr_tables.sh ../../../mfn2_ef/data/wtc_grch38_chr1.vcf.gz 1 ../../../mfn2_ef`
+
 `cd ../../`
 
 _**end of optional section**_
