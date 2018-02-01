@@ -1,4 +1,4 @@
-_**Requirements**_
+# _**Requirements**_
 
 *python >= 3.4 pandas >= 0.21.0 numpy >= 1.13.3 docopt >= 0.6.2 pyfaidx >= 0.5.1 regex Bio re
 *bcftools >= 1.5 ** this is optional - you can also use the pre-generated version of files for this tutorial
@@ -6,7 +6,9 @@ _**Requirements**_
 
 _You can get all of these using conda and/or pip._
 
-For this tutorial we'll explore the gene MFN2 (on chromosome 1) in the genome of WTC, an iPSC line generate by the Conklin Lab @ UCSF/Gladstone Institutes.
+### For this tutorial we'll explore the gene MFN2 (on chromosome 1) in the genome of WTC, an iPSC line generate by the Conklin Lab @ UCSF/Gladstone Institutes.
+
+# Tutorial
 
 1. Navigate to a directory where you want to keep the ExcisionFinder tools.
 
@@ -17,7 +19,7 @@ For this tutorial we'll explore the gene MFN2 (on chromosome 1) in the genome of
 3. Download the data you'll need into this new folder.
 
 `cd mfn2_ef`
-`wget ht&#8203;http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/'
+`wget http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/'
 
 2. Move out of that directory, and clone the ExcisionFinder repo.
 
