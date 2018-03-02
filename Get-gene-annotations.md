@@ -3,3 +3,7 @@ ExcisionFinder defines a gene as targetable in an individual for allele-specific
 Settings for UCSC browser to get Ensembl annotations:
 
 ![](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gene_annots/UCSC_settings.png)
+
+We have tested this with human reference genome GrCh37. 
+
+Other instructions are in the Jupyter notebook. Please don't hesitate to contact us with any issues/questions. 
