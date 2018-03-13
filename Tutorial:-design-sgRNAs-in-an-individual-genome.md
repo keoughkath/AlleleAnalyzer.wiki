@@ -20,6 +20,8 @@ _You can get all of these using conda and/or pip._
 
 `mkdir mfn2_ef`
 
+`cd mfn2_ef`
+
 ### 2. Download the data you'll need into this new folder. 
 
 * GrCh38 PAM locations `hg38_pams/` make sure you download the entire directory with all of the files it contains from [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/). If you want to re-generate these files yourself, or perhaps generate them for a different reference genome, you can do so using the scripts in `ExcisionFinder/preprocessing/find_pams_in_reference/`.
