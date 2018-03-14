@@ -38,19 +38,19 @@ To see the inputs this script takes, type the following command:
 
 This should output the following:
 
-`get_chr_tables.py generates a table (tsv file) listing all variants in a defined interval for a specified 
-individual (based on input VCF file). This basically reformats genotypes from VCF for easier 
-processing later when designing sgRNAs.
-Written in Python v 3.6.1.
-Kathleen Keough and Michael Olvera 2017-2018.
-Usage:
-	get_chr_tables.py <vcf_file> <locus> <outdir> <name>
+`get_chr_tables.py generates a table (tsv file) listing all variants in a defined interval for a specified `
+`individual (based on input VCF file). This basically reformats genotypes from VCF for easier `
+`processing later when designing sgRNAs.`
+`Written in Python v 3.6.1.`
+`Kathleen Keough and Michael Olvera 2017-2018.`
+`Usage:`
+	`get_chr_tables.py <vcf_file> <locus> <outdir> <name>`
 
-Arguments:
-	vcf_file           The sample vcf file, separated by chromosome. 
-	locus	           Locus from which to pull variants, in format chromosome:start-stop.
-	outdir             Directory in which to save the output files.
-	name		   The name for the output file.`
+`Arguments:`
+	`vcf_file           The sample vcf file, separated by chromosome. `
+	`locus	           Locus from which to pull variants, in format chromosome:start-stop.`
+	`outdir             Directory in which to save the output files.`
+	`name		   The name for the output file.``
 
 This describes the inputs this script takes. In our example, the following command should work from the `mfn2_ef/` directory that you created.
 
