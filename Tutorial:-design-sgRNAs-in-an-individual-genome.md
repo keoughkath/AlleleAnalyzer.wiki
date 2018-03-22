@@ -135,6 +135,6 @@ This will output a file called `mfn2_wtc_guides.tsv`. You can open this in Excel
 
 6. Generate an IGV-friendly file to check out your new sgRNAs. 
 
-`python ../ExcisionFinder/scripts/make_pretty_igv.py mfn2/mfn2_wtc_guides.tsv mfn2_wtc_igv mfn2_wtc`
+`python ../ExcisionFinder/scripts/make_pretty_igv.py mfn2/mfn2_wtc_guides.tsv mfn2/mfn2_wtc_igv mfn2_wtc`
 
 This will output a file called mfn2_wtc_igv.bed which you can view using [IGV](http://software.broadinstitute.org/software/igv/) to visualize your guides.
