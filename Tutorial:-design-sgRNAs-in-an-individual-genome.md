@@ -30,7 +30,7 @@ To get only the files for a specific Cas type, adapt the follow command:
 
 `wget --cut-dirs=3 -r -np -nH -l1 -A "chr1_SpCas9_pam*.npy" http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg38_pams/`
 
-To get all of the PAM sites for all of the Cas types, download, gunzip and untar the tar archive for your reference genome, e.g. `hg38_pams_all.tar.gz`.
+To get all of the PAM sites for all of the Cas types, download, gunzip and untar the tar archive for your reference genome, e.g. `hg38_pams_all.tar.gz`. Make a directory called `hg38_pams` and move these files there.
 
 * Fasta file for the chromosome on which your gene is located. You can find these in multiple places on the internet, but we recommend downloading from [UCSC](http://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/) to ensure compatibility.
 * 1000 Genomes variant annotations, with data such as rsID and allele frequency for each variant. File is named `chr1_1kgp_gendat_hg38.h5` located [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/1KGP_variant_annotations/). You only need to download chromosome 1 for this tutorial.
@@ -63,6 +63,8 @@ This describes the inputs this script takes. In our example, the following comma
 
 `python ../ExcisionFinder/preprocessing/generate_gens_dfs/get_chr_tables.py wtc_chr1_hg38.vcf.gz 1:11980181-12013515 mfn2 mfn2`
 
+This will make a new directory, 'mfn2', and save the gens dataframe in it, titled 'mfn2.hdf5'. If you used the above command, the file should be about 74kb. You can compare it with the sample output file found [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/). 
+
 ### 4. Generate a targ dataframe for MFN2. This dataframe will store annotations for each variant in MFN2 in this genome (WTC) that tell us whether the variant generates allele-specific sgRNA sites for the Cas variety/varieties specified.
 
 Again, use the `-h` option to explore the arguments for this script. 
@@ -88,7 +90,9 @@ This should output:
 
 A command that you can use for this tutorial is: 
 
-`python ../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py  mfn2_ef/mfn2.hdf5 SpCas9 1 hg38_pams/ hg38_chr1.fa  mfn2_ef/mfn2`
+`python ../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py  mfn2/mfn2.hdf5 SpCas9 1 hg38_pams/ chr1.fa  mfn2/mfn2`
+
+This will generate a file called mfn2_targ.hdf5 in the directory mfn2/ which should be about 108 KB in size. 
 
 5. Generate all of the allele-specific sgRNAs for your MFN2.
 
@@ -125,8 +129,12 @@ should return:
 
 The command for this tutorial is:
 
-`python ../ExcisionFinder/scripts/gen_sgRNAs.py mfn2_ef/mfn2.hdf5 mfn2_ef/mfn2_targ.hdf5 1:11980181-12013515 hg38_pams/ hg38_chr1.fa mfn2_ef/mfn2_wtc SpCas9 20 chr1_1kgp_gendat_hg38.h5`
+`python ../ExcisionFinder/scripts/gen_sgRNAs.py mfn2/mfn2.hdf5 mfn2/mfn2_targ.hdf5 1:11980181-12013515 hg38_pams/ chr1.fa mfn2/mfn2_wtc SpCas9 20 chr1_1kgp_gendat_hg38.h5`
 
-6. Generate an IGV-friendly file to check out your new sgRNAs.
+This will output a file called `mfn2_wtc_guides.tsv`. You can open this in Excel to easily view it. Compare it to the sample output to check whether everything is working. 
 
-`python ../ExcisionFinder/scripts/make_pretty_igv.py mfn2_ef/mfn2_wtc_guides.tsv ../../mfn2_ef/mfn2_vars_hg38.txt ../../mfn2_ef/mfn2_as_igv.bed`
+6. Generate an IGV-friendly file to check out your new sgRNAs. 
+
+`python ../ExcisionFinder/scripts/make_pretty_igv.py mfn2/mfn2_wtc_guides.tsv mfn2_wtc_igv mfn2_wtc`
+
+This will output a file called mfn2_wtc_igv.bed which you can view using [IGV](http://software.broadinstitute.org/software/igv/) to visualize your guides.
