@@ -61,7 +61,7 @@ This should output the following:
 
 This describes the inputs this script takes. In our example, the following command should work from the `mfn2_ef/` directory that you created.
 
-`python ../ExcisionFinder/preprocessing/generate_gens_dfs/get_chr_tables.py wtc_chr1_hg38.vcf.gz 1:11980181-12013515 mfn2_ef/ mfn2`
+`python ../ExcisionFinder/preprocessing/generate_gens_dfs/get_chr_tables.py wtc_chr1_hg38.vcf.gz 1:11980181-12013515 mfn2 mfn2`
 
 ### 4. Generate a targ dataframe for MFN2. This dataframe will store annotations for each variant in MFN2 in this genome (WTC) that tell us whether the variant generates allele-specific sgRNA sites for the Cas variety/varieties specified.
 
