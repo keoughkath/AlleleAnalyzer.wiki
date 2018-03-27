@@ -139,4 +139,4 @@ This will output a file called `mfn2_wtc_guides.tsv`. You can open this in Excel
 
 This will output a file called mfn2_wtc_igv.bed which you can view using [IGV](http://software.broadinstitute.org/software/igv/) to visualize your guides.
 
-** For more features of this script, such as predicting specificity of each guide, see [this page](https://github.com/keoughkath/ExcisionFinder/wiki/Features-of-gen_sgRNAs.py) **
+**** For more features of this script, such as predicting specificity of each guide, see [this page](https://github.com/keoughkath/ExcisionFinder/wiki/Features-of-gen_sgRNAs.py) ****
