@@ -90,6 +90,8 @@ To check your output against ours, check out the sample output [here](http://lig
 
 This section identifies pairs allele-specific sgRNA sites that are likely to disrupt a coding exon, thus meeting our definition of "putatively targetable", and outputs their guides. This requires you to have a file in your current directory that describes where the coding exons are for genes for this reference genome annotation. This can be found [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/) by downloading the file `gene_list_hg37.tsv`, with details on how it was generated [here](https://github.com/keoughkath/ExcisionFinder/blob/master/preprocessing/get_gene_list/get_gene_list.ipynb).
 
+`curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/gene_list_hg37.tsv -o gene_list_hg37.tsv`
+
 *Sample Usage*:
 
 `python3 ../ExcisionFinder/scripts/ExcisionFinder.py -vg gene_list_hg37.tsv MFN2 mfn2_hg19_annots.hdf5 10000 SpCas9 wtc_phased_hg19.bcf wtc_targ --guides=mfn2_wtc_guides.tsv`
