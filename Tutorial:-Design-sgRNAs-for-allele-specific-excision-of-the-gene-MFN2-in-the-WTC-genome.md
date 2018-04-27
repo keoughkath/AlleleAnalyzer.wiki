@@ -16,7 +16,7 @@ In this step we're converting the genotypes in the VCF/BCF file from a `1|0` typ
 
 *Sample Usage*:
 
-`python ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19_gens`
+`python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19_gens`
 
 Here is a legend to the above command:
 
@@ -49,7 +49,7 @@ Additionally, you will need the fasta file for GrCh37 (hg19), which you can down
 
 *Sample Usage*:
 
-`python ../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py mfn2_hg19_gens.hdf5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
+`python3 ../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py mfn2_hg19_gens.hdf5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
 
 Here is a legend to the above command:
 `../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py`: script name
@@ -71,7 +71,7 @@ This section design all possible allele-specific guides in the gene _MFN2_ for W
 
 *Sample Usage*:
 
-`python ../ExcisionFinder/scripts/gen_sgRNAs.py mfn2_hg19_gens.hdf5 mfn2_hg19_annots.hdf5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc SpCas9 20`
+`python3 ../ExcisionFinder/scripts/gen_sgRNAs.py mfn2_hg19_gens.hdf5 mfn2_hg19_annots.hdf5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc SpCas9 20`
 
 Here is a legend to the above command:
 `../ExcisionFinder/scripts/gen_sgRNAs.py`: script name
@@ -92,7 +92,7 @@ This section identifies pairs allele-specific sgRNA sites that are likely to dis
 
 *Sample Usage*:
 
-`python ../ExcisionFinder/scripts/ExcisionFinder.py -vg gene_list_hg37.tsv MFN2 mfn2_hg19_annots.hdf5 10000 SpCas9 wtc_phased_hg19.bcf wtc_targ --guides=mfn2_wtc_guides.tsv`
+`python3 ../ExcisionFinder/scripts/ExcisionFinder.py -vg gene_list_hg37.tsv MFN2 mfn2_hg19_annots.hdf5 10000 SpCas9 wtc_phased_hg19.bcf wtc_targ --guides=mfn2_wtc_guides.tsv`
 
 Here is a legend to the above command:
 
