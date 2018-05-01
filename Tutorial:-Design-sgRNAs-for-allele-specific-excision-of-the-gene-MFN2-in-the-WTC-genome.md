@@ -135,7 +135,7 @@ Here is a legend to the above command:
 `--guides=mfn2_wtc_guides.tsv`: All allele-specific guides available in this locus, as generated earlier
 
 This should output 3 files, `wtc_targ.h5`, `wtc_targgenes_evaluated.txt`, and `wtc_targpair_guides.tsv`. 
-`wtc_targ.hg5` simply tells you whether WTC is targetable for allele-specific excision. `wtc_targgenes_evaluated.txt` is more handy when evaluating multiple genes/loci, as it is a list of all genes that had enough variants annotated and coding exons in order to be evaluated. `wtc_targpair_guides.tsv` is the sgRNAs for the identified targetable variant pairs. 
+`wtc_targ.hg5` simply tells you whether _MFN2_ in WTC is targetable for allele-specific excision. `wtc_targgenes_evaluated.txt` is more handy when evaluating multiple genes/loci, as it is a list of all genes that had enough variants annotated and coding exons in order to be evaluated. `wtc_targpair_guides.tsv` is the sgRNAs for the identified targetable variant pairs. 
 
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
