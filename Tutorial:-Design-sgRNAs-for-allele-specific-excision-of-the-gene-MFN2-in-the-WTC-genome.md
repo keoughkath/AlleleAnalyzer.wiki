@@ -21,8 +21,11 @@ In this step we're converting the genotypes in the VCF/BCF file from a `1|0` typ
 Here is a legend to the above command:
 
 `../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py`: script name
+
 `wtc_phased_hg19.bcf`: BCF filename
+
 `1:11980181-12013515`: locus for _MFN2_
+
 `mfn2_hg19_gens`: prefix for output file
 
 The outputted file will be: 
@@ -53,10 +56,15 @@ Additionally, you will need the fasta file for GrCh37 (hg19), which you can down
 
 Here is a legend to the above command:
 `../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py`: script name
+
 `mfn2_hg19_gens.hdf5`: File with explicit genotypes generated earlier
+
 `SpCas9`: Type of Cas being evaluated
+
 `hg19_pams/`: Directory containing PAM site locations for SpCas9 in hg19
+
 `chr1.fa`: hg19 chromosome 1 Fasta file
+
 `mfn2_hg19_annots`: Outputted file prefix with annotations for each variant of allele-specific sgRNA sites
 
 The outputted file will be: 
@@ -75,13 +83,21 @@ This section design all possible allele-specific guides in the gene _MFN2_ for W
 
 Here is a legend to the above command:
 `../ExcisionFinder/scripts/gen_sgRNAs.py`: script name
+
 `mfn2_hg19_gens.hdf5`: Explicit genotypes file generated earlier
+
 `mfn2_hg19_annots.hdf5`: Variant annotations in this locus for generate allele-specific sgRNA sites
+
 `1:12040238-12073572`: _MFN2_ locus
+
 `hg19_pams/`: Directory containing PAM site locations for SpCas9 in hg19
+
 `chr1.fa`: hg19 chromosome 1 Fasta file
+
 `mfn2_wtc`: Prefix for outputted guides file
+
 `SpCas9`: Type of Cas evaluated
+
 `20`: Length of sgRNA
 
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
@@ -99,14 +115,23 @@ This section identifies pairs allele-specific sgRNA sites that are likely to dis
 Here is a legend to the above command:
 
 `../ExcisionFinder/scripts/ExcisionFinder.py`: script name
+
 `-vg`: options specifying that we want "verbose" output (i.e. the script prints out messages as it runs) and we want guides outputted for the targetable variant pairs
+
 `gene_list_hg37.tsv`: File detailing locations of coding exons for genes, necessary for determining targetability
+
 `MFN2`: The gene we're analyzing
+
 `mfn2_hg19_annots.hdf5`: Variant annotations in this locus for generate allele-specific sgRNA sites
+
 `10000`: Maximum distance (in bp) for targetable variant pairs
+
 `SpCas9`: The Cas variety being analyzed
+
 `wtc_phased_hg19.bcf`: BCF filename
+
 `wtc_targ`: Prefix for output files
+
 `--guides=mfn2_wtc_guides.tsv`: All allele-specific guides available in this locus, as generated earlier
 
 This should output 3 files, `wtc_targ.h5`, `wtc_targgenes_evaluated.txt`, and `wtc_targpair_guides.tsv`. 
