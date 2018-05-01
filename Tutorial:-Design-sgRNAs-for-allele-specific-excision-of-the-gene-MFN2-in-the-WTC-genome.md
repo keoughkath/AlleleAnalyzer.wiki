@@ -36,7 +36,7 @@ To check your output against ours, check out the sample output [here](http://lig
 
 ### Generate variant annotation files
 
-This section annotates variants that make, break or are near PAM sites. This part requires that you have downloaded the pre-computed locations of PAM sites for SpCas9 analyzed by ExcisionFinder (available [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg19_pams/)). Make a new directory in your current directory titled 'hg19_pams'. Download `chr1_SaCas9_pam_sites_for.npy` and `chr1_SaCas9_pam_sites_rev.npy` to the directory 'hg19_pams':
+This section annotates variants that make, break or are near PAM sites. This part requires that you have downloaded the pre-computed locations of PAM sites for SpCas9 analyzed by ExcisionFinder (available [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg19_pams/)). Note that you can generate these files yourself for any genome for which you have a fasta file using the tool `preprocessing/find_pams_in_reference/pam_pos_genome.py`, but for this tutorial, it's easier to use the pre-generated files. Make a new directory in your current directory titled 'hg19_pams'. Download `chr1_SaCas9_pam_sites_for.npy` and `chr1_SaCas9_pam_sites_rev.npy` to the directory 'hg19_pams':
 
 `mkdir hg19_pams`
 
