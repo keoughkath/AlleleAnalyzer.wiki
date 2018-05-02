@@ -1,6 +1,7 @@
 gen_sgRNAs.py is a script that is designed to take the output of generate_targ_dfs (in preprocessing) and output allele-specific sgRNAs. This page is intended to help users understand the various options available when using gen_sgRNAs.py.
 
 **Usage:**
+
 `gen_sgRNAs.py [-ch] <bcf> <annots_file> <locus> <pams_dir> <ref_fasta> <out> <cas_types> <guide_length> [<gene_vars>] [--crispor] [<ref_gen>] [--hom] [--bed] [--max_indel=<S>]`
 
 | Arguments:         | Details                                                      |
