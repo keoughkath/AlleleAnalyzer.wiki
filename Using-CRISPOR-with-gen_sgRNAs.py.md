@@ -14,8 +14,8 @@ Additionally, you need a bunch of bwt-related files for the reference genome you
 
 | Genome | CRISPOR Genome Files                                         | Fasta Files                                                  |
 | ------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| hg38   | [2bit/bwt files download](http://crispor.tefor.net/genomes/hg38/) | [hg38.fa download](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/) |
-| hg19   | [2bit/bwt files download](http://crispor.tefor.net/genomes/hg19/) | [Use twoBitToFa](https://genome.ucsc.edu/goldenPath/help/twoBit.html) |
+| hg38   | [2bit/bwt files](http://crispor.tefor.net/genomes/hg38/) | [hg38.fa](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) |
+| hg19   | [2bit/bwt files](http://crispor.tefor.net/genomes/hg19/) | Use [twoBitToFa](https://genome.ucsc.edu/goldenPath/help/twoBit.html) |
 
 So for instance, if you're using hg38, you need all of the following files in the `hg38` directory: 
 
