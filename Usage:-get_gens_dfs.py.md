@@ -3,13 +3,13 @@ individual (based on input VCF file). This basically reformats genotypes from VC
 processing later when designing sgRNAs.
 
 
-##### Usage:
+### Usage:
 
 ​	`get_gens_dfs.py <vcf_file> <locus> <out> [-f][--bed] [—chrom]`
 
-##### Expanded Examples:
+### Expanded Examples:
 
-###### Producing a gens file for one locus:
+#### Producing a gens file for one locus:
 
 ```bash
 python3 get_gens_dfs.py
@@ -18,7 +18,7 @@ python3 get_gens_dfs.py
  OUT_GENS
 ```
 
-###### Producing a gens file from several loci:
+#### Producing a gens file from several loci:
 
 ```Bash
 python3 get_gens_file.py
@@ -36,7 +36,7 @@ where the `loci.bed` file is formated like so:
 11	61940001	61963675	BEST1
 ```
 
-##### Arguments and Options:
+### Arguments and Options:
 
 | Arguments: | Details                                                      |
 | ---------- | ------------------------------------------------------------ |
