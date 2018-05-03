@@ -1,8 +1,7 @@
 get_gens_dfs.py generates a table (tsv file) listing all variants in a defined interval for a specified 
 individual (based on input VCF file). This basically reformats genotypes from VCF for easier 
 processing later when designing sgRNAs.
-Written in Python v 3.6.1.
-Kathleen Keough et al 2017-2018.
+
 
 ##### Usage:
 
@@ -42,8 +41,8 @@ where the `loci.bed` file is formated like so:
 | Arguments: | Details                                                      |
 | ---------- | ------------------------------------------------------------ |
 | `vcf_file` | BCF/VCF file with genotypes. Files should be gzipped  (using `bcftools` or `bgzip` ) and include an index (using `bcftools` or `tabix`). |
-| `locus`    | Locus from which to pull variants, in format chromosome:start-stop, or a BED file if --bed. |
-| `out`      | The name for the output file and directory in which to save the output files. |
+| `locus`    | Locus from which to pull variants, in format chromosome:start-stop, or a BED file if `--bed` is specified. |
+| `out`      | The name for the output file and directory in which to save the output files. The output is an `.h5` file. Do not include the extention. |
 
 | Options:  | Details                                                      |
 | --------- | ------------------------------------------------------------ |
