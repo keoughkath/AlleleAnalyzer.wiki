@@ -4,7 +4,12 @@ The first thing you will need is the VCF or BCF file for your individual. You ca
 
 Start by making a directory at the same levels as the ExcisionFinder directory. For instance, if the `ls` command shows the `ExcisionFinder` directory in your current directory, make a new directory for this tutorial `mkdir tutorial_directory` and move into it `cd tutorial_directory`. Next, download the files named `wtc_phased_hg19.bcf` and `wtc_phased_hg19.bcf.csi` to the directory from which you're completing this tutorial:
 
-```curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/wtc_phased_hg19.bcf -o wtc_phased_hg19.bcf
+```bash
+mkdir tutorial_directory
+
+cd tutorial_directory
+
+curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/wtc_phased_hg19.bcf -o wtc_phased_hg19.bcf
 
 curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/wtc_phased_hg19.bcf.csi -o wtc_phased_hg19.bcf.csi
 ```
