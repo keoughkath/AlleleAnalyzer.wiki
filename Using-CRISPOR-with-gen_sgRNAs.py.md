@@ -12,10 +12,10 @@ Additionally, you need a bunch of bwt-related files for the reference genome you
 
  You can find 2bit files, as well as all other files required for CRISPOR, for human reference hg38 [here](http://crispor.tefor.net/genomes/hg38/), and hg19 [here](http://crispor.tefor.net/genomes/hg19/). To produce `.fa` files from these files, you can use `twoBitToFa` provided by UCSC. Instructions on how to use it can be found here. You can download the hg38.fa file [here](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/).
 
-| Genome | CRISPOR Genome Files                                         | Fasta Files                                                  |
-| ------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| hg38   | [2bit/bwt files](http://crispor.tefor.net/genomes/hg38/) | [hg38.fa](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) |
-| hg19   | [2bit/bwt files](http://crispor.tefor.net/genomes/hg19/) | Use [twoBitToFa](https://genome.ucsc.edu/goldenPath/help/twoBit.html) |
+| Genome | 2bit Genome Files                                            | Index Files (BWT)                                            | Fasta Files                                                  |
+| ------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| hg38   | [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit) | [CRISPOR](http://crispor.tefor.net/genomes/hg38/) or use bwa index | [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) |
+| hg19   | [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.2bit) | [CRISPOR](http://crispor.tefor.net/genomes/hg19/) or use bwa index | Use [twoBitToFa](https://genome.ucsc.edu/goldenPath/help/twoBit.html) |
 
 So for instance, if you're using hg38, you need all of the following files in the `hg38` directory: 
 
