@@ -13,7 +13,8 @@ Kathleen Keough et al 2017-2018.
 ###### Producing a gens file for one locus:
 
 ```bash
-python3 get_gens_dfs.py INPUT.vcf.gz\
+python3 get_gens_dfs.py
+ INPUT.vcf.gz\
  1:11980181-12013515\
  OUT_GENS
 ```
@@ -21,7 +22,8 @@ python3 get_gens_dfs.py INPUT.vcf.gz\
 ###### Producing a gens file from several loci:
 
 ```Bash
-python3 get_gens_file.py INPUT.vcf.gz\
+python3 get_gens_file.py
+ INPUT.vcf.gz\
  loci.bed\
  OUT_multi_loci_gens\
  --bed
