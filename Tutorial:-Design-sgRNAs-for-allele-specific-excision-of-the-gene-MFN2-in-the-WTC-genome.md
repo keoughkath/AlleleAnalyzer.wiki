@@ -20,16 +20,16 @@ In this tutorial we will analyze the gene _MFN2_, which is a dominant negative d
 In this step we're grabbing some information about variants in _MFN2_ in WTC including variant genomic location, reference allele and alternate allele. 
 
 *Sample Usage*:
-
-`python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19_gens`
-
+```bash
+python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19_gens
+```
 Here is a legend to the above command:
 
 `../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py`: script name
 
 `wtc_phased_hg19.bcf`: BCF filename
 
-`1:11980181-12013515`: locus for _MFN2_
+`1:12040238-12073572`: locus for _MFN2_
 
 `mfn2_hg19_gens`: prefix for output file
 
@@ -42,19 +42,20 @@ To check your output against ours, check out the sample output [here](http://lig
 ### Generate variant annotation files
 
 This section annotates variants that make, break or are near PAM sites. This part requires that you have downloaded the pre-computed locations of PAM sites for SpCas9 analyzed by ExcisionFinder (available [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg19_pams/)). Note that you can generate these files yourself for any genome for which you have a fasta file using the tool `preprocessing/find_pams_in_reference/pam_pos_genome.py`, but for this tutorial, it's easier to use the pre-generated files. Make a new directory in your current directory titled 'hg19_pams'. Download `chr1_SaCas9_pam_sites_for.npy` and `chr1_SaCas9_pam_sites_rev.npy` to the directory 'hg19_pams':
+```bash
+mkdir hg19_pams
 
-`mkdir hg19_pams`
+curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg19_pams/chr1_SpCas9_pam_sites_for.npy -o hg19_pams/chr1_SpCas9_pam_sites_for.npy
 
-`curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg19_pams/chr1_SpCas9_pam_sites_for.npy -o hg19_pams/chr1_SpCas9_pam_sites_for.npy`
-
-`curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg19_pams/chr1_SpCas9_pam_sites_rev.npy -o hg19_pams/chr1_SpCas9_pam_sites_rev.npy`
+curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/hg19_pams/chr1_SpCas9_pam_sites_rev.npy -o hg19_pams/chr1_SpCas9_pam_sites_rev.npy
+```
 
 Additionally, you will need the fasta file for GrCh37 (hg19), which you can download from the [UCSC genome browser](http://hgdownload.soe.ucsc.edu/goldenPath/hg19/chromosomes/). Download the file `chr1.fa.gz` to your current directory and gunzip it:
+```bash
+curl http://hgdownload.soe.ucsc.edu/goldenPath/hg19/chromosomes/chr1.fa.gz -o chr1.fa.gz
 
-`curl http://hgdownload.soe.ucsc.edu/goldenPath/hg19/chromosomes/chr1.fa.gz -o chr1.fa.gz`
-
-`gunzip chr1.fa.gz`
-
+gunzip chr1.fa.gz
+```
 *Sample Usage*:
 
 `python3 ../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py mfn2_hg19_gens.hdf5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
@@ -84,12 +85,12 @@ This section design all possible allele-specific guides in the gene _MFN2_ for W
 
 *Sample Usage*:
 
-`python3 ../ExcisionFinder/scripts/gen_sgRNAs.py mfn2_hg19_gens.hdf5 mfn2_hg19_annots.hdf5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc SpCas9 20`
+`python3 ../ExcisionFinder/scripts/gen_sgRNAs.py wtc_phased_hg19.bcf mfn2_hg19_annots.hdf5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc SpCas9 20`
 
 Here is a legend to the above command:
 `../ExcisionFinder/scripts/gen_sgRNAs.py`: script name
 
-`mfn2_hg19_gens.hdf5`: Explicit genotypes file generated earlier
+`wtc_phased_hg19.bcf`: BCF genotype file
 
 `mfn2_hg19_annots.hdf5`: Variant annotations in this locus for generate allele-specific sgRNA sites
 
