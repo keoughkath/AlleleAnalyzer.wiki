@@ -52,10 +52,10 @@ Additionally, you will need the fasta file for GrCh37 (hg19), which you can down
 
 *Sample Usage*:
 
-`python3 ../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py mfn2_hg19_gens.hdf5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
+`python3 ../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py mfn2_hg19_gens.hdf5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
 
 Here is a legend to the above command:
-`../ExcisionFinder/preprocessing/generate_targ_dfs/gen_targ_dfs.py`: script name
+`../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py`: script name
 
 `mfn2_hg19_gens.hdf5`: File with explicit genotypes generated earlier
 
