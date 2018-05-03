@@ -4,10 +4,10 @@ The first thing you will need is the VCF or BCF file for your individual. You ca
 
 Start by making a directory at the same levels as the ExcisionFinder directory. For instance, if the `ls` command shows the `ExcisionFinder` directory in your current directory, make a new directory for this tutorial `mkdir tutorial_directory` and move into it `cd tutorial_directory`. Next, download the files named `wtc_phased_hg19.bcf` and `wtc_phased_hg19.bcf.csi` to the directory from which you're completing this tutorial:
 
-`curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/wtc_phased_hg19.bcf -o wtc_phased_hg19.bcf`
+```curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/wtc_phased_hg19.bcf -o wtc_phased_hg19.bcf
 
-`curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/wtc_phased_hg19.bcf.csi -o wtc_phased_hg19.bcf.csi`
-
+curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/wtc_phased_hg19.bcf.csi -o wtc_phased_hg19.bcf.csi
+```
 In this tutorial we will analyze the gene _MFN2_, which is a dominant negative disease gene that causes Charcot-Marie-Tooth Disease. The locus for this gene in the reference genome GrCh37 is 1:12040238-12073572 [source](https://www.ncbi.nlm.nih.gov/gene/9927). This indicates that the gene is located on chromosome 1, starts at genomic coordinate 11980181 and ends at genomic coordinate 12013515.
 
 ### Generate variant information files
