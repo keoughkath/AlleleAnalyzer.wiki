@@ -69,12 +69,14 @@ gunzip chr1.fa.gz
 ```
 *Sample Usage*:
 
+Note: this is a bit slow (it's doing a lot of work). 
+
 `python3 ../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py mfn2_hg19_gens.h5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
 
 Here is a legend to the above command:
 `../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py`: script name
 
-`mfn2_hg19_gens.hdf5`: File with explicit genotypes generated earlier
+`mfn2_hg19_gens.h5`: File with explicit genotypes generated earlier
 
 `SpCas9`: Type of Cas being evaluated
 
@@ -116,6 +118,8 @@ Here is a legend to the above command:
 `SpCas9`: Type of Cas evaluated
 
 `20`: Length of sgRNA
+
+This should output 
 
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
  
