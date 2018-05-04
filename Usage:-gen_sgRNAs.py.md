@@ -118,4 +118,4 @@ hg19.fa		hg19.fa.ann	hg19.fa.pac	hg19.sizes
 | `--bed`          | Design sgRNAs for multiple regions specified in a BED file.  |
 | `--max_indel=<S>`  | Maximum size for INDELS. Must be smaller than guide_length [default: 5]. |
 | `-r` | Returns sgRNA sequences as RNA, rather than DNA sequences. Useful for ordering guides. |
-| `-d` | Return dummy guides for variants without a PAM. By default, when a position has an allele with no PAM, that allele's sgRNA is returned as a '-'. With `-d` a poly-G/C sequence is returned, in case a dummy sgRNA sequence is needed for downstream analysis.  |
+| `-d` | e.g. when variant makes or breaks a PAM. By default, when a position has an allele with no PAM, that allele's sgRNA is returned as a '-'. With `-d` a poly-G/C sequence is returned, in case a dummy sgRNA sequence is needed for downstream analysis.  |
