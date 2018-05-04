@@ -1,1 +1,1 @@
-ExcisionFinder. Kathleen Keough et al. 2018.
+ExcisionFinder. Keough et al. 2018.
