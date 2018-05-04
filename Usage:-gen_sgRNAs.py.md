@@ -4,7 +4,7 @@ gen_sgRNAs.py is a script that is designed to take the output of generate_targ_d
 
 ### Usage:
 
-`gen_sgRNAs.py [-ch] <bcf> <annots_file> <locus> <pams_dir> <ref_fasta> <out> <cas_types> <guide_length> [<gene_vars>] [--crispor] [<ref_gen>] [--hom] [--bed] [--max_indel=<S>]`
+`gen_sgRNAs.py [-chvrd] <bcf> <annots_file> <locus> <pams_dir> <ref_fasta> <out> <cas_types> <guide_length> [<gene_vars>] [--crispor] [<ref_gen>] [--hom] [--bed] [--max_indel=<S>]`
 
 ### Expanded Examples:
 
