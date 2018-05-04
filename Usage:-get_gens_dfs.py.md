@@ -12,7 +12,7 @@ processing later when designing sgRNAs.
 #### Producing a gens file for one locus:
 
 ```bash
-python3 get_gens_dfs.py
+python3 get_gens_df.py\
  INPUT.vcf.gz\
  1:11980181-12013515\
  OUT_GENS
@@ -21,7 +21,7 @@ python3 get_gens_dfs.py
 #### Producing a gens file from several loci:
 
 ```Bash
-python3 get_gens_file.py
+python3 get_gens_df.py\
  INPUT.vcf.gz\
  loci.bed\
  OUT_multi_loci_gens\
