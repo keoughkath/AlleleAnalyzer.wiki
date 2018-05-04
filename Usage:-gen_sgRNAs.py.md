@@ -8,10 +8,24 @@ gen_sgRNAs.py is a script that is designed to take the output of generate_targ_d
 
 ### Expanded Examples:
 
-#### Generating allele-specific sgRNAs:
+#### Generating allele-specific sgRNAs for both SpCas9 and SaCas9:
 
 ```bash
 python3 gen_sgRNAs.py\
+ INPUT.vcf.gz\
+ INPUT_annots.hdf5\
+ 1:11980181-12013515\
+ hg19_pams\
+ chr1.fa\
+ INPUT_sgrnas\
+ SpCas9,SaCas9\
+ 20
+```
+#### Generate allele-specific guides in order-ready format for Synthigo (as RNA sequences).
+
+```bash
+python3 gen_sgRNAs.py\
+ -r\
  INPUT.vcf.gz\
  INPUT_annots.hdf5\
  1:11980181-12013515\
@@ -21,12 +35,10 @@ python3 gen_sgRNAs.py\
  SpCas9\
  20
 ```
-
 #### Generating non-allele-specific sgRNAs:
 
 ```bash
 python3 gen_sgRNAs.py\
- --hom\
  INPUT.vcf.gz\
  INPUT_annots.hdf5\
  1:11980181-12013515\
@@ -34,14 +46,14 @@ python3 gen_sgRNAs.py\
  chr1.fa\
  INPUT_sgrnas\
  SpCas9\
- 20
+ 20\
+ --hom
 ```
 
 #### Generating allele-specific sgRNAs while ignoring INDELs larger than 5bp:
 
 ```bash
 python3 gen_sgRNAs.py\
- --max_indel=5\
  INPUT.vcf.gz\
  INPUT_annots.hdf5\
  1:11980181-12013515\
@@ -49,7 +61,8 @@ python3 gen_sgRNAs.py\
  chr1.fa\
  INPUT_sgrnas\
  SpCas9\
- 20
+ 20\
+ --max_indel=5
 ```
 
 #### Generating allele-specific sgRNAs with CRISPOR scores
@@ -62,7 +75,6 @@ cd /path/to/ExcisionFinder/scripts/; conda env create -f conda.yml
 
 ```Bash
 python3 gen_sgRNAs.py\
- --crispor\
  INPUT.vcf.gz\
  INPUT_annots.hdf5\
  1:11980181-12013515\
@@ -71,6 +83,7 @@ python3 gen_sgRNAs.py\
  INPUT_sgrnas\
  SpCas9\
  20\
+ --crispor\
  hg19
 ```
 
@@ -104,3 +117,5 @@ hg19.fa		hg19.fa.ann	hg19.fa.pac	hg19.sizes
 | `ref_gen`        | Directory name of reference genome (complete) which can be downloaded from UCSC (see wiki). This is required if you specify --crispor |
 | `--bed`          | Design sgRNAs for multiple regions specified in a BED file.  |
 | `--max_indel=<S>`  | Maximum size for INDELS. Must be smaller than guide_length [default: 5]. |
+| `-r` | Returns sgRNA sequences as RNA, rather than DNA sequences. Useful for ordering guides. |
+| `-d` | Return dummy guides for variants without a PAM. By defalut, when a position has an allele with no PAM, that alleles sgRNA is returned as a '-'. With `-d` a poly-G/C sequence is returned, in case a dummy sgRNA sequence is needed for downstream analysis.  |
