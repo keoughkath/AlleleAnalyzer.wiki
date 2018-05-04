@@ -32,7 +32,7 @@ In this step we're grabbing some information about variants in _MFN2_ in WTC inc
 
 *Sample Usage*:
 ```bash
-python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19_
+python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19
 ```
 Here is a legend to the above command:
 
@@ -42,7 +42,7 @@ Here is a legend to the above command:
 
 `1:12040238-12073572`: locus for _MFN2_
 
-`mfn2_hg19_`: prefix for output file
+`mfn2_hg19`: prefix for output file
 
 You should see the following in your terminal if it runs correctly:
 ```
