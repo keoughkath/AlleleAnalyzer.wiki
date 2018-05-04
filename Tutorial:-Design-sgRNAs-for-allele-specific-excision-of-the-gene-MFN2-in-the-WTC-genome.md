@@ -48,6 +48,19 @@ The outputted file will be:
 
 `mfn2_hg19_gens.h5`
 
+You should see the following in your terminal if it runs correctly:
+```
+{'--bed': False,
+ '--chrom': False,
+ '-f': False,
+ '<locus>': '1:12040238-12073572',
+ '<out>': 'mfn2_hg19_',
+ '<vcf_file>': 'wtc_phased_hg19.bcf'}
+bcftools version 1.6 running
+Running single locus
+Lines   total/split/realigned/skipped:	3/0/0/0
+finished
+```
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
 ### Generate variant annotation files
