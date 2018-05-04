@@ -6,7 +6,7 @@ In order to use the tools described in this tutorial, you will need to have clon
 
 Clone the repo with the following command in your terminal:
 ```
- git clone https://github.com/keoughkath/ExcisionFinder.wiki.git
+ git clone https://github.com/keoughkath/ExcisionFinder.git
 ```
 
 Next, make sure you have all of the required tools to run ExcisionFinder using [this wiki page](https://github.com/keoughkath/ExcisionFinder/wiki/Install-ExcisionFinder-and-its-requirements) and checking the `requirements.txt` file.
