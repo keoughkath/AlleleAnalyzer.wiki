@@ -44,10 +44,6 @@ Here is a legend to the above command:
 
 `mfn2_hg19_`: prefix for output file
 
-The outputted file will be: 
-
-`mfn2_hg19_gens.h5`
-
 You should see the following in your terminal if it runs correctly:
 ```
 {'--bed': False,
@@ -61,6 +57,11 @@ Running single locus
 Lines   total/split/realigned/skipped:	3/0/0/0
 finished
 ```
+
+The outputted file will be: 
+
+`mfn2_hg19_gens.h5`
+
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
 ### Generate variant annotation files
