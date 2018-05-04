@@ -32,7 +32,7 @@ In this step we're grabbing some information about variants in _MFN2_ in WTC inc
 
 *Sample Usage*:
 ```bash
-python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19_gens
+python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_hg19_
 ```
 Here is a legend to the above command:
 
@@ -42,11 +42,11 @@ Here is a legend to the above command:
 
 `1:12040238-12073572`: locus for _MFN2_
 
-`mfn2_hg19_gens`: prefix for output file
+`mfn2_hg19_`: prefix for output file
 
 The outputted file will be: 
 
-`mfn2_hg19_gens.hdf5`
+`mfn2_hg19_gens.h5`
 
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
@@ -69,7 +69,7 @@ gunzip chr1.fa.gz
 ```
 *Sample Usage*:
 
-`python3 ../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py mfn2_hg19_gens.hdf5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
+`python3 ../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py mfn2_hg19_gens.h5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
 
 Here is a legend to the above command:
 `../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py`: script name
