@@ -136,7 +136,7 @@ Here is a legend to the above command:
 
 `20`: Length of sgRNA
 
-This should output 
+This should output `mfn2_hg19_annots.hdf5`.
 
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
  
