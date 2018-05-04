@@ -85,7 +85,9 @@ gunzip chr1.fa.gz
 
 Note: this is a bit slow (it's doing a lot of work). 
 
-`python3 ../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py mfn2_wtc_hg19_gens.h5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots`
+
+```python3 ../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py mfn2_wtc_hg19_gens.h5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots
+```
 
 Here is a legend to the above command:
 `../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py`: script name
