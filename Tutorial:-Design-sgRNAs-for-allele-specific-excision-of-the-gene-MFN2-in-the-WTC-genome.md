@@ -111,7 +111,7 @@ To check your output against ours, check out the sample output [here](http://lig
 
 ### Design all possible allele-specific guides in _MFN2_ for WTC
 
-This section design all possible allele-specific guides in the gene _MFN2_ for WTC based on heterozygous variants.
+This section designs all possible allele-specific guides in the gene _MFN2_ for WTC based on heterozygous variants.
 
 *Sample Usage*:
 
