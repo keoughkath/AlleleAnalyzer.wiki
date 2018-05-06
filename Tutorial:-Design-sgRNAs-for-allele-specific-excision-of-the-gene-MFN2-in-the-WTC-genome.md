@@ -144,7 +144,7 @@ To check your output against ours, check out the sample output [here](http://lig
  
 ### Determine whether there are any targetable pairs in _MFN2_ for WTC
 
-This section identifies pairs allele-specific sgRNA sites that are likely to disrupt a coding exon, thus meeting our definition of "putatively targetable", and outputs their guides. This requires you to have a file in your current directory that describes where the coding exons are for genes for this reference genome annotation. This can be found [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/) by downloading the file `gene_list_hg37.tsv`, with details on how it was generated [here](https://github.com/keoughkath/ExcisionFinder/blob/master/preprocessing/get_gene_list/get_gene_list.ipynb).
+This section identifies pairs of allele-specific sgRNA sites that are likely to disrupt a coding exon, thus meeting our definition of "putatively targetable", and outputs their guides. This requires you to have a file in your current directory that describes where the coding exons are for genes for this reference genome annotation. This can be found [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/) by downloading the file `gene_list_hg37.tsv`, with details on how it was generated [here](https://github.com/keoughkath/ExcisionFinder/blob/master/preprocessing/get_gene_list/get_gene_list.ipynb).
 
 ```
 curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/gene_list_hg37.tsv -o gene_list_hg37.tsv
