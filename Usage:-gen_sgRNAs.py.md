@@ -31,7 +31,7 @@ python3 gen_sgRNAs.py\
  1:11980181-12013515\
  hg19_pams\
  chr1.fa\
- INPUT_sgrnas\
+ OUTPUT_sgrnas\
  SpCas9\
  20
 ```
@@ -44,7 +44,7 @@ python3 gen_sgRNAs.py\
  1:11980181-12013515\
  hg19_pams\
  chr1.fa\
- INPUT_sgrnas\
+ OUTPUT_sgrnas\
  SpCas9\
  20\
  --hom
@@ -59,7 +59,7 @@ python3 gen_sgRNAs.py\
  1:11980181-12013515\
  hg19_pams\
  chr1.fa\
- INPUT_sgrnas\
+ OUTPUT_sgrnas\
  SpCas9\
  20\
  --max_indel=5
