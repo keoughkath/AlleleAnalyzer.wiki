@@ -11,6 +11,10 @@ These should be installed using your favorite Python packages manager (i.e. cond
 
 * Pandas (>= 0.21.0)
 * Numpy (>= 1.13.3)
+* docopt
+* regex
+* PyTables
+* biopython
 
 **set-cover specific**
 * pulp (>= 1.6.8)
