@@ -2,11 +2,11 @@ ExcisionFinder defines a gene as targetable in an individual for allele-specific
 
 Settings for UCSC browser to get NCBI RefSeq annotations for GrCh37:
 
-![](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gene_annots/UCSC_settings.png)
+![](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/github_images/ucsc_refseq_grch37_settings.png)
 
 Settings for UCSC browser to get NCBI RefSeq annotations for GrCh38:
 
-![](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gene_annots/grch38_annots.png)
+![](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/github_images/ucsc_refseq_grch38_settings.png)
 
 We have tested this with human reference genome GrCh37 and GrCh38. 
 
