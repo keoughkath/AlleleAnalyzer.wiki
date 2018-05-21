@@ -10,4 +10,4 @@ Given a VCF file for a human genome, ExcisionFinder can determine which genes ar
 
 **Reference dataset**: ExcisionFinder relies on data from the [1000 Genomes Project](http://www.internationalgenome.org/) to explore targetability of a gene or genomic region in varied people. 
 
-**Analysis of individual genomes**: Given a VCF, ExcisionFinder annotates the variants in the individual (based on human assembly genome hg19) and identifies allele-specific CRISPR sites genome-wide. These can then be used to design allele-specific sgRNAs. 
+**Analysis of individual genomes**: Given a VCF or BCF file, ExcisionFinder annotates the variants in the individual and designs allele-specific or personalized (non-allele-specific) sgRNA sites genome-wide. 
