@@ -4,7 +4,7 @@ gen_sgRNAs.py is a script that is designed to take the output of generate_targ_d
 
 ### Usage:
 
-`gen_sgRNAs.py [-chvrd] <bcf> <annots_file> <locus> <pams_dir> <ref_fasta> <out> <cas_types> <guide_length> [<gene_vars>] [--crispor] [<ref_gen>] [--hom] [--bed] [--max_indel=<S>]`
+`gen_sgRNAs.py [-chvrd] <bcf> <annots_file> <locus> <pams_dir> <ref_fasta> <out> <cas_types> <guide_length> [<gene_vars>] [--crispor=<ref_gen>] [--hom] [--bed] [--max_indel=<S>] [--ref_guides]`
 
 ### Expanded Examples:
 
@@ -21,7 +21,7 @@ python3 gen_sgRNAs.py\
  SpCas9,SaCas9\
  20
 ```
-#### Generate allele-specific guides in order-ready format for Synthigo (as RNA sequences).
+#### Generate allele-specific guides in order-ready format for Synthego (as RNA sequences).
 
 ```bash
 python3 gen_sgRNAs.py\
@@ -35,7 +35,7 @@ python3 gen_sgRNAs.py\
  SpCas9\
  20
 ```
-#### Generating non-allele-specific sgRNAs:
+#### Generating personalized non-allele-specific sgRNAs:
 
 ```bash
 python3 gen_sgRNAs.py\
@@ -67,7 +67,7 @@ python3 gen_sgRNAs.py\
 
 #### Generating allele-specific sgRNAs with CRISPOR scores
 
-On your first run, you will need to create a condo environment: 
+On your first run, you will need to create a conda environment: 
 
 ```bash
 cd /path/to/ExcisionFinder/scripts/; conda env create -f conda.yml
@@ -106,16 +106,18 @@ hg19.fa		hg19.fa.ann	hg19.fa.pac	hg19.sizes
 | `out`              | Directory in which to save the output files.                 |
 | `cas_types`        | Cas types you would like to analyze, comma-separated (e.g. SpCas9,SaCas9). |
 | `guide_length`     | Guide length, commonly 20 bp, comma-separated if different for different cas types. |
-| `gene_vars`        | Optional. Gene variants HDF5 file originating from 1000 Genomes Data, formatted in order to add rsID and allele frequency (AF) data to variants. Pre-generated, download [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/mfn2_ef_tutorial/). |
+| `gene_vars`        | Optional. Gene variants HDF5 file originating from 1000 Genomes Data, formatted in order to add rsID and allele frequency (AF) data to variants. Pre-generated, download [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/1kgp_dat/). |
 
 | Options:         | Details                                                      |
 | ---------------- | ------------------------------------------------------------ |
 | `-h` or  `—help` | Displays information about `gen_sgRNAs.py`.                  |
 | `-c`             | Do not take the reverse complement of the guide sequence for '-' stranded guides (when the PAM is on the 5' end). Default behavior is to take the reverse complement. |
+| `-v` | Run in verbose mode, nice to track progress or for debugging. |
 | `--hom`            | Use 'homozygous' mode, which is basically finding all CRISPR sites (non-allele-specific) in a more personalized way by taking in individual variants. |
-| `—crispor`       | Add CRISPOR specificity scores to outputted guides. From Haeussler et al. Genome Biology 2016. For more information, see [Using CRISPOR with gen_sgRNAs.py](https://github.com/keoughkath/ExcisionFinder/wiki/Using-CRISPOR-with-gen_sgRNAs.py) |
-| `ref_gen`        | Directory name of reference genome (complete) which can be downloaded from UCSC (see wiki). This is required if you specify --crispor |
+| `—crispor=<ref_gen>`       | Add CRISPOR specificity scores to outputted guides. From Haeussler et al. Genome Biology 2016. For more information, see [Using CRISPOR with gen_sgRNAs.py](https://github.com/keoughkath/ExcisionFinder/wiki/Using-CRISPOR-with-gen_sgRNAs.py). `<ref_gen>`is the directory name of reference genome (complete) which can be downloaded from UCSC (see wiki). This is required if you specify --crispor |
 | `--bed`          | Design sgRNAs for multiple regions specified in a BED file.  |
 | `--max_indel=<S>`  | Maximum size for INDELS. Must be smaller than guide_length [default: 5]. |
 | `-r` | Returns sgRNA sequences as RNA, rather than DNA sequences. Useful for ordering guides. |
 | `-d` | e.g. when variant makes or breaks a PAM. By default, when a position has an allele with no PAM, that allele's sgRNA is returned as a '-'. With `-d` a poly-G/C sequence is returned, in case a dummy sgRNA sequence is needed for downstream analysis.  |
+| `-C --cas-list` | List available cas types and exits. |
+| `--ref_guides` | Design guides for reference genome, ignoring variants in region. |
