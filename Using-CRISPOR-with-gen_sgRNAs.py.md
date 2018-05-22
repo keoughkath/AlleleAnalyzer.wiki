@@ -8,7 +8,7 @@ For the CRISPOR element of `gen_sgRNAs.py` to work, you need to install the rele
 
 #### Downloads
 
-Additionally, you need a bunch of bwt-related files for the reference genome you're using to the directory from which you're completing your analysis and put it in a directory named the name of your reference genome, e.g. `hg38/hg38.2bit`, due to the way CRISPOR operates.
+Additionally, you need a bunch of bwt-related files for the reference genome you're using to the directory from which you're completing your analysis and put it in a directory named the name of your reference genome, e.g. `hg38/hg38/hg38.2bit`, due to the way CRISPOR operates.
 
  You can find 2bit files, as well as all other files required for CRISPOR, for human reference hg38 [here](http://crispor.tefor.net/genomes/hg38/), and hg19 [here](http://crispor.tefor.net/genomes/hg19/). To produce `.fa` files from these files, you can use `twoBitToFa` provided by UCSC. Instructions on how to use it can be found here. You can download the hg38.fa file [here](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/).
 
@@ -17,7 +17,7 @@ Additionally, you need a bunch of bwt-related files for the reference genome you
 | hg38   | [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit) | [CRISPOR](http://crispor.tefor.net/genomes/hg38/) or use bwa index | [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) |
 | hg19   | [UCSC](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.2bit) | [CRISPOR](http://crispor.tefor.net/genomes/hg19/) or use bwa index | Use [twoBitToFa](https://genome.ucsc.edu/goldenPath/help/twoBit.html) |
 
-So for instance, if you're using hg38, you need all of the following files in the `hg38` directory: 
+So for instance, if you're using hg38, you need all of the following files in the `hg38/hg38` directory: 
 
 > hg38.2bit	hg38.fa.amb	hg38.fa.bwt	hg38.fa.sa
 > hg38.fa		hg38.fa.ann	hg38.fa.pac	hg38.sizes
