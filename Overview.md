@@ -6,7 +6,7 @@ Given a VCF file for a human genome, ExcisionFinder can determine which genes ar
 
 # How it works
 
-![](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/github_images/ef_flow_chart.png)
+![](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/github_images/ef_flow_chart.pdf)
 
 **Reference dataset**: ExcisionFinder relies on data from the [1000 Genomes Project](http://www.internationalgenome.org/) to explore targetability of a gene or genomic region in varied people. 
 
