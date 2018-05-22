@@ -4,8 +4,8 @@ annot_variants.py generates a dataframe that stores annotations for each variant
 
 ### Usage:
 
-`annot_variants.py <gens_file> <cas> <pams_dir> <ref_genome_fasta> <out> [--bed]`
-
+`annot_variants.py [-v] <gens_file> <cas> <pams_dir> <ref_genome_fasta> <out> [--guide_len=<S>]`
+    
 `annot_variants.py -C | --cas-list`
 
 ### Expanded Examples:
@@ -48,4 +48,4 @@ python3 annot_variants.py --cas-list\
 | ---------------- | ------------------------------------------------------------ |
 | `-h` or  `—help` | Displays information about `annot_variants.py`.                  |
 | `-c` or `--cas-list` | List cas enzymes avalible for analysis. |
-| `--bed`          | Design sgRNAs for multiple regions specified in a BED file.  |
+| `--guide_len`          | Guide length (default=20)  |
