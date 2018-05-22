@@ -5,7 +5,7 @@ processing later when designing sgRNAs.
 
 ### Usage:
 
-​	`get_gens_dfs.py <vcf_file> <locus> <out> [-f][--bed] [—chrom]`
+​	`get_gens_dfs.py <vcf_file> <locus> <out> [-fv] [--bed] [--chrom]`
 
 ### Expanded Examples:
 
@@ -47,5 +47,6 @@ where the `loci.bed` file is formated like so:
 | Options:  | Details                                                      |
 | --------- | ------------------------------------------------------------ |
 | `-f`      | If this option is specified, keeps homozygous variants in output file. |
+| `-v` |  				   Verbose mode. |
 | `--bed`   | Indicates that a BED file is being used in place of a locus. BED files are expected to include the CHROM, START, STOP, and ID column. |
 | `--chrom` | Run on entire chromosome.                                    |
