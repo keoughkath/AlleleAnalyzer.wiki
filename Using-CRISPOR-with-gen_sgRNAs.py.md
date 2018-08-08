@@ -4,7 +4,7 @@
 
 For the CRISPOR element of `gen_sgRNAs.py` to work, you need to install the relevant dependencies. We encompassed these in an Anaconda environment file, crispor.yml, located in the `scripts/` directory of ExcisionFinder. To install this environment, navigate to the `scripts/` directory and use the following command: 
 
-`conda env create -f conda.yml`
+`conda env create -f crispor.yml`
 
 #### Downloads
 
