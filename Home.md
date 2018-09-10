@@ -4,7 +4,7 @@ AlleleAnalyzer was previously named ExcisionFinder. The tool has since grown to 
 
 Reference Pages:
 
-* [Install AlleleAnalyzer and it's requirements](https://github.com/keoughkath/AlleleAnalyzer/wiki/Install-AlleleAnalyzer-and-its-requirements)
+* [Install AlleleAnalyzer and its requirements](https://github.com/keoughkath/AlleleAnalyzer/wiki/Install-AlleleAnalyzer-and-its-requirements)
 * [annot_variants.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-annot_variants.py)
 * [gen_sgRNAs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-gen_sgRNAs.py)
 * [get_gens_dfs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-get_gens_dfs.py)
