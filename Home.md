@@ -4,15 +4,15 @@ AlleleAnalyzer was previously named ExcisionFinder. The tool has since grown to 
 
 Reference Materials:
 
-[Install AlleleAnalyzer and it's requirements](https://github.com/keoughkath/AlleleAnalyzer/wiki/Install-AlleleAnalyzer-and-its-requirements)
-[annot_variants.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-annot_variants.py)
-[gen_sgRNAs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-gen_sgRNAs.py)
-[get_gens_dfs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-get_gens_dfs.py)
-[Using CRISPOR with gen_sgRNAs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Using-CRISPOR-with-gen_sgRNAs.py)
-[Get gene annotations, e.g. for whole-exome analyses](https://github.com/keoughkath/AlleleAnalyzer/wiki/Get-gene-annotations)
+* [Install AlleleAnalyzer and it's requirements](https://github.com/keoughkath/AlleleAnalyzer/wiki/Install-AlleleAnalyzer-and-its-requirements)
+* [annot_variants.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-annot_variants.py)
+* [gen_sgRNAs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-gen_sgRNAs.py)
+* [get_gens_dfs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-get_gens_dfs.py)
+* [Using CRISPOR with gen_sgRNAs.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Using-CRISPOR-with-gen_sgRNAs.py)
+* [Get gene annotations, e.g. for whole-exome analyses](https://github.com/keoughkath/AlleleAnalyzer/wiki/Get-gene-annotations)
 
 
 Step-by-Step Tutorials:
-[Tutorial: Design sgRNAs for allele specific excision of the gene MFN2 in the WTC genome](https://github.com/keoughkath/AlleleAnalyzer/wiki/Tutorial:-Design-sgRNAs-for-allele-specific-excision-of-the-gene-MFN2-in-the-WTC-genome)
+* [Tutorial: Design sgRNAs for allele specific excision of the gene MFN2 in the WTC genome](https://github.com/keoughkath/AlleleAnalyzer/wiki/Tutorial:-Design-sgRNAs-for-allele-specific-excision-of-the-gene-MFN2-in-the-WTC-genome)
 
 
