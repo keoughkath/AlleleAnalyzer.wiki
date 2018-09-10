@@ -2,7 +2,7 @@ Welcome to the AlleleAnalyzer wiki! This is the place to find documentation and 
 
 AlleleAnalyzer was previously named ExcisionFinder. The tool has since grown to encompass more than just excisions, so we renamed it to reflect that, however ExcisionFinder is still a part of the larger AlleleAnalyzer tool. 
 
-Reference Materials:
+Reference Pages:
 
 * [Install AlleleAnalyzer and it's requirements](https://github.com/keoughkath/AlleleAnalyzer/wiki/Install-AlleleAnalyzer-and-its-requirements)
 * [annot_variants.py](https://github.com/keoughkath/AlleleAnalyzer/wiki/Usage:-annot_variants.py)
