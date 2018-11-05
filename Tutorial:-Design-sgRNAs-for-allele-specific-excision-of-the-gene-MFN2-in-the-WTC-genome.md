@@ -32,7 +32,7 @@ In this step we're grabbing some information about variants in _MFN2_ in WTC inc
 
 *copy and paste*:
 ```bash
-python3 ../ExcisionFinder/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_wtc_hg19
+python3 ../AlleleAnalyzer/preprocessing/generate_gens_dfs/get_gens_df.py wtc_phased_hg19.bcf 1:12040238-12073572 mfn2_wtc_hg19
 ```
 Here is a legend to the above command:
 
