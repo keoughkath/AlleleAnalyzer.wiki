@@ -105,7 +105,7 @@ Here is a legend to the above command:
 
 The outputted file will be: 
 
-`mfn2_hg19_annots.hdf5`
+`mfn2_hg19_annots.h5`
 
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
@@ -116,7 +116,7 @@ This section designs all possible allele-specific guides in the gene _MFN2_ for 
 *copy and paste*:
 
 ```
-python3 ../AlleleAnalyzer/scripts/gen_sgRNAs.py wtc_phased_hg19.bcf mfn2_hg19_annots.hdf5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc SpCas9 20
+python3 ../AlleleAnalyzer/scripts/gen_sgRNAs.py wtc_phased_hg19.bcf mfn2_hg19_annots.h5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc SpCas9 20
 ```
 
 Here is a legend to the above command:
@@ -124,7 +124,7 @@ Here is a legend to the above command:
 
 `wtc_phased_hg19.bcf`: BCF genotype file
 
-`mfn2_hg19_annots.hdf5`: Variant annotations in this locus for generate allele-specific sgRNA sites
+`mfn2_hg19_annots.h5`: Variant annotations in this locus for generate allele-specific sgRNA sites
 
 `1:12040238-12073572`: _MFN2_ locus
 
@@ -153,7 +153,7 @@ curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_publ
 *Sample Usage*:
 
 ```
-python3 ../AlleleAnalyzer/scripts/ExcisionFinder.py -vg gene_list_hg37.tsv MFN2 mfn2_hg19_annots.hdf5 10000 SpCas9 wtc_phased_hg19.bcf wtc_targ --guides=mfn2_wtc_guides.tsv
+python3 ../AlleleAnalyzer/scripts/ExcisionFinder.py -vg gene_list_hg37.tsv MFN2 mfn2_hg19_annots.h5 10000 SpCas9 wtc_phased_hg19.bcf wtc_targ --guides=mfn2_wtc_guides.tsv
 ```
 
 Here is a legend to the above command:
@@ -166,7 +166,7 @@ Here is a legend to the above command:
 
 `MFN2`: The gene we're analyzing
 
-`mfn2_hg19_annots.hdf5`: Variant annotations in this locus for generate allele-specific sgRNA sites
+`mfn2_hg19_annots.h5`: Variant annotations in this locus for generate allele-specific sgRNA sites
 
 `10000`: Maximum distance (in bp) for targetable variant pairs
 
