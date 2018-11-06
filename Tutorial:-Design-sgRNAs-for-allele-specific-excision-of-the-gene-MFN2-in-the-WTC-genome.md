@@ -60,7 +60,7 @@ finished
 
 The outputted file will be: 
 
-`mfn2_wtc_hg19_gens.h5`
+`mfn2_wtc_hg19.h5`
 
 To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
