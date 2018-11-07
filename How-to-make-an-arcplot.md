@@ -1,4 +1,4 @@
-Are you dazzled by the beautiful colors and arcs of the arcplots in our [preprint](https://www.biorxiv.org/content/early/2018/09/11/342923)? Example commands are shown here to learn how to make your own for the gene *HSPB1* with a 5kb window on either side.
+Are you dazzled by the beautiful colors and arcs of the arcplots in our [preprint](https://www.biorxiv.org/content/early/2018/09/11/342923)? Example commands are shown here to learn how to make your own for the gene *HSPB1* with a 5kb window on either side with data from the [1000 Genomes Project](http://www.internationalgenome.org/).
 
 ## 1.) Reformat variants in your region of interest.
 
