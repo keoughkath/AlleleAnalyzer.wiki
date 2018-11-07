@@ -14,5 +14,6 @@ Reference Pages:
 
 Step-by-Step Tutorials:
 * [Tutorial: Design sgRNAs for allele specific excision of the gene MFN2 in the WTC genome](https://github.com/keoughkath/AlleleAnalyzer/wiki/Tutorial:-Design-sgRNAs-for-allele-specific-excision-of-the-gene-MFN2-in-the-WTC-genome)
+* [Tutorial: How to make an arcplot with 1000 Genomes Data](https://github.com/keoughkath/AlleleAnalyzer/wiki/Tutorial:-How-to-make-an-arcplot)
 
 
