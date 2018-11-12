@@ -14,6 +14,8 @@ Are you dazzled by the beautiful colors and arcs of the arcplots in our [preprin
 
 ## 4.) Generate arcplot input file.
 
+Note: you can download the 1kg_allsamples.tsv [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/1kgp_dat/). It's the samples file from the [1000 Genomes Project](http://www.internationalgenome.org/).
+
 `python ~/AlleleAnalyzer/plotting_scripts/gen_arcplot_input.py hspb1_combos_exh.tsv hspb1_arcplot_in --sample_legend=~/1kg_allsamples.tsv`
 
 ## .) Plot arcplot.
