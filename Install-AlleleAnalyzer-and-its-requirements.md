@@ -4,6 +4,7 @@ All noted as "specific" only need to be downloaded for that specific use-case. M
 
 * Operating systems: Unix, OSX
 * Python 3.x, 2.7.x for CRISPOR portion
+* R (>= 3.4.3) for arcplots
 
 #### Python modules:
 
@@ -24,6 +25,15 @@ These should be installed using your favorite Python packages manager (i.e. cond
 
 #### External binaries (preprocessing-specific)
 * bcftools (>= 1.5)
+
+#### R modules (to make arcplots):
+* readr
+* tidyr
+* dplyr
+* reshape2
+* ggraph
+* igraph
+* viridis
 
 ### Download the software
 
