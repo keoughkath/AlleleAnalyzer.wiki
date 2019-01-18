@@ -39,12 +39,12 @@ These should be installed using your favorite Python packages manager (i.e. cond
 
 Clone the latest version from Github: 
 
-`git clone https://github.com/keoughkath/ExcisionFinder`
+`git clone https://github.com/keoughkath/AlleleAnalyzer`
 
-### Update ExcisionFinder
+### Update AlleleAnalyzer
 
-As ExcisionFinder gains new features and bugs are solved, changes will be made. To keep your installation current, cd into the installation directory and pull the latest version: 
+As AlleleAnalyzer gains new features and bugs are solved, changes will be made. To keep your installation current, cd into the installation directory and pull the latest version: 
 
-`cd ExcisionFinder`
+`cd AlleleAnalyzer`
 
 `git pull`
