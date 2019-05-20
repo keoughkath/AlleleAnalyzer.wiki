@@ -4,7 +4,7 @@ gen_sgRNAs.py is a script that is designed to take the output of generate_targ_d
 
 ### Usage:
 
-`gen_sgRNAs.py [-chvrd] <bcf> <annots_file> <locus> <pams_dir> <ref_fasta> <out> <cas_types> <guide_length> [<gene_vars>] [--crispor=<ref_gen>] [--hom] [--bed] [--max_indel=<S>] [--ref_guides]`
+`gen_sgRNAs.py [-chvrd] <bcf> <annots_file> <locus> <pams_dir> <ref_fasta> <out> <cas_types> <guide_length> [<gene_vars>] [--crispor=<ref_gen>] [--hom] [--bed] [--max_indel=<S>] [--ref_guides] [--min-score=<S>]`
 
 ### Expanded Examples:
 
@@ -121,3 +121,4 @@ hg19.fa		hg19.fa.ann	hg19.fa.pac	hg19.sizes
 | `-d` | e.g. when variant makes or breaks a PAM. By default, when a position has an allele with no PAM, that allele's sgRNA is returned as a '-'. With `-d` a poly-G/C sequence is returned, in case a dummy sgRNA sequence is needed for downstream analysis.  |
 | `-C --cas-list` | List available cas types and exits. |
 | `--ref_guides` | Design guides for reference genome, ignoring variants in region. |
+| `--min-score` | User may specify minimum predicted CRISPOR specificity score to allow in sgRNAs |
