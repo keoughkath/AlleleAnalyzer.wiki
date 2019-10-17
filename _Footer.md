@@ -1,1 +1,1 @@
-AlleleAnalyzer. Keough et al. 2018.
+AlleleAnalyzer. Keough et al. 2019, Genome Biology.
