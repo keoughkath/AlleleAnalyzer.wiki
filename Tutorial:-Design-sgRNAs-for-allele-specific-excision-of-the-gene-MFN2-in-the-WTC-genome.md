@@ -87,13 +87,13 @@ Note: this is a bit slow (it's doing a lot of work).
 
 
 ```
-python3 ../AlleleAnalyzer/preprocessing/annotate_variants/annot_variants.py mfn2_wtc_hg19_gens.h5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots
+python3 ../AlleleAnalyzer/preprocessing/annotate_variants/annot_variants.py mfn2_wtc_hg19.h5 SpCas9 hg19_pams/ chr1.fa mfn2_hg19_annots
 ```
 
 Here is a legend to the above command:
 `../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py`: script name
 
-`mfn2_wtc_hg19_gens.h5`: File with explicit genotypes generated earlier
+`mfn2_wtc_hg19.h5`: File with explicit genotypes generated earlier
 
 `SpCas9`: Type of Cas being evaluated
 
