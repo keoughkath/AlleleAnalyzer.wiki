@@ -138,7 +138,7 @@ Here is a legend to the above command:
 
 `20`: Length of sgRNA
 
-This should output `mfn2_wtc_guides.tsv`.
+This should output `mfn2_wtc_guides.tsv`. The latter four sets of sgRNAs will have one sgRNA that is all "C"s or "G"s. This indicates that the heterozygous variant that the sgRNA is designed around creates or destroys a PAM site, thereby rendering on the alleles untargetable. The option -d will instead output these sgRNAs are "----" if desired by the user.
 
 To check your output against ours, check out the sample output [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
  
