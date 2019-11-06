@@ -62,7 +62,7 @@ The outputted file will be:
 
 `mfn2_wtc_hg19.h5`
 
-To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
+To check your output against ours, check out the sample output [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
 ### Generate variant annotation files
 
@@ -107,7 +107,7 @@ The outputted file will be:
 
 `mfn2_hg19_annots.h5`
 
-To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
+To check your output against ours, check out the sample output [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
 ### Design all possible allele-specific guides in _MFN2_ for WTC
 
@@ -116,7 +116,7 @@ This section designs all possible allele-specific guides in the gene _MFN2_ for 
 *copy and paste*:
 
 ```
-python3 ../AlleleAnalyzer/scripts/gen_sgRNAs.py wtc_phased_hg19.bcf mfn2_hg19_annots.h5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc SpCas9 20
+python3 ../AlleleAnalyzer/scripts/gen_sgRNAs.py wtc_phased_hg19.bcf mfn2_hg19_annots.h5 1:12040238-12073572 hg19_pams/ chr1.fa mfn2_wtc_guides SpCas9 20
 ```
 
 Here is a legend to the above command:
@@ -140,14 +140,14 @@ Here is a legend to the above command:
 
 This should output `mfn2_wtc_guides.tsv`.
 
-To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
+To check your output against ours, check out the sample output [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
  
 ### Determine whether there are any targetable pairs in _MFN2_ for WTC
 
 This section identifies pairs of allele-specific sgRNA sites that are likely to disrupt a coding exon, thus meeting our definition of "putatively targetable", and outputs their guides. This requires you to have a file in your current directory that describes where the coding exons are for genes for this reference genome annotation. This can be found [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/) by downloading the file `gene_list_hg37.tsv`, with details on how it was generated [here](https://github.com/keoughkath/AlleleAnalyzer/blob/master/preprocessing/get_gene_list/get_gene_list.ipynb).
 
 ```
-curl http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/gene_list_hg37.tsv -o gene_list_hg37.tsv
+curl https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/gene_list_hg37.tsv -o gene_list_hg37.tsv
 ```
 
 *Sample Usage*:
@@ -181,6 +181,6 @@ Here is a legend to the above command:
 This should output 3 files, `wtc_targ.h5`, `wtc_targgenes_evaluated.txt`, and `wtc_targpair_guides.tsv`. 
 `wtc_targ.hg5` simply tells you whether _MFN2_ in WTC is targetable for allele-specific excision. `wtc_targgenes_evaluated.txt` is more handy when evaluating multiple genes/loci, as it is a list of all genes that had enough variants annotated and coding exons in order to be evaluated. `wtc_targpair_guides.tsv` is the sgRNAs for the identified targetable variant pairs. 
 
-To check your output against ours, check out the sample output [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
+To check your output against ours, check out the sample output [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
 
 Please send us a note with any questions or if anything in here is confusing!
