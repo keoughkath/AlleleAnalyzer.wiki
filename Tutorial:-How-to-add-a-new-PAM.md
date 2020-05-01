@@ -4,7 +4,7 @@ A cool feature of AlleleAnalyzer is that you can add a new PAM if, say, you disc
 
 The file CAS_LIST.txt in the `scripts/` directory of AlleleAnalyzer centralized all of the PAM site information for each Cas variety analyzed by the tool. To add a new Cas/PAM, just add a new line following the below format where the second line is tab (`\t`) separated.
 
-`# Cpf1, PAM 5' of guides`\newline
+`# Cpf1, PAM 5' of guides`  
 `cpf1	TTTN	5'`
 
 ## 2.) Search the reference genome for the PAM(s).
