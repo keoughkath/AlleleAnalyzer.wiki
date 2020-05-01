@@ -9,7 +9,7 @@ cpf1	TTTN	5'`
 
 ## 2.) Search the reference genome for the PAM(s).
 
-`bash find_pams_all_chromosomes.sh ~/hg38.fa 22 ~/hg38_pams/ SaCas9_KKH`
+`python preprocessing/find_pams_in_reference/pam_pos_genome.py 22 ~/hg38.fa Cpf1 ~/hg38_pams/cpf1`
 
 ## 3.) Use AlleleAnalyzer tools with your new PAM!
 
