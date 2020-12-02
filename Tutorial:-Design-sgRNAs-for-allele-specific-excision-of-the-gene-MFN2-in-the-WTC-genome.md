@@ -139,21 +139,15 @@ Here is a legend to the above command:
 `20`: Length of sgRNA
 
 This should output `mfn2_wtc_guides.tsv`. The latter four sets of sgRNAs will have one sgRNA that is all "C"s or "G"s. This indicates that the heterozygous variant that the sgRNA is designed around creates or destroys a PAM site, thereby rendering on the alleles untargetable. The option -d will instead output these sgRNAs are "----" if desired by the user.
-
-To check your output against ours, check out the sample output [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_output/).
  
 ### Determine whether there are any targetable pairs in _MFN2_ for WTC
 
-This section identifies pairs of allele-specific sgRNA sites that are likely to disrupt a coding exon, thus meeting our definition of "putatively targetable", and outputs their guides. This requires you to have a file in your current directory that describes where the coding exons are for genes for this reference genome annotation. This can be found [here](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/) by downloading the file `gene_list_hg37.tsv`, with details on how it was generated [here](https://github.com/keoughkath/AlleleAnalyzer/blob/master/preprocessing/get_gene_list/get_gene_list.ipynb).
-
-```
-curl https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/gene_list_hg37.tsv -o gene_list_hg37.tsv
-```
+This section identifies pairs of allele-specific sgRNA sites that are likely to disrupt a coding exon, thus meeting our definition of "putatively targetable", and outputs their guides. This requires you to have a GFF file in your current directory that describes where the coding exons are for genes for this reference genome annotation. One place to download these types of files are from [RefSeq](https://www.ncbi.nlm.nih.gov/projects/genome/guide/human/index.shtml)
 
 *Sample Usage*:
 
 ```
-python3 ../AlleleAnalyzer/scripts/ExcisionFinder.py -vg gene_list_hg37.tsv MFN2 mfn2_hg19_annots.h5 10000 SpCas9 wtc_phased_hg19.bcf wtc_targ --guides=mfn2_wtc_guides.tsv
+python3 ../AlleleAnalyzer/scripts/ExcisionFinder.py -vg genes_hg19.gff MFN2 mfn2_hg19_annots.h5 10000 SpCas9 wtc_phased_hg19.bcf wtc_targ --guides=mfn2_wtc_guides.tsv
 ```
 
 Here is a legend to the above command:
