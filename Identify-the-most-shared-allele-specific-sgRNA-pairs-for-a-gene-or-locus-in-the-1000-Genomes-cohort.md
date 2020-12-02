@@ -12,8 +12,6 @@ If you're low on space, once you download the VCF you can extract just your gene
 
 5.) Use `gen_arcplot_input.py` to generate an arcplot input dataframe. 
 
-6.) Open the arcplot input dataframe with Excel, and sort by the n_inds column. This will put the most shared pairs at the top of the file!
-
-7.) [optional] Merge the arcplot input file with the [pre-generated variant info file from 1000 Genomes](http://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/1kgp_dat/) to get allele frequency and rsID information for each variant pair. 
+6.) Open the arcplot input dataframe with Excel, and sort by the n_inds column. This will put the most shared pairs at the top of the file! 
 
 Note: each variant pair analyzed here may have more than one allele-specific sgRNA that can be designed to it. sgRNA design currently must be done based on an individual genome, so in order to get the sgRNA associated with a variant pair, identify an individual that has both variants, and design sgRNAs to their genome. 
