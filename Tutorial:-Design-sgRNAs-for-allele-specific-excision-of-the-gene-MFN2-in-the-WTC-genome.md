@@ -1,4 +1,4 @@
-Here are the instructions for how to apply ExcisionFinder to a genome to identify allele-specific CRISPR sites and design allele-specific sgRNAs. This tutorial is a "simplest-case" scenario, for more complex features please look through the rest of the wiki and the descriptions accompanying each of the tools. 
+Here are the instructions for how to apply AlleleAnalyzer to a genome to identify allele-specific CRISPR sites and design allele-specific sgRNAs. This tutorial is a "simplest-case" scenario, for more complex features please look through the rest of the wiki and the descriptions accompanying each of the tools. 
 
 ### Getting Started
 
@@ -66,7 +66,7 @@ To check your output against ours, check out the sample output [here](https://li
 
 ### Generate variant annotation files
 
-This section annotates variants that make, break or are near PAM sites. This part requires that you have downloaded the pre-computed locations of PAM sites for SpCas9 analyzed by ExcisionFinder (available [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/hg19_pams/)). Note that you can generate these files yourself for any genome for which you have a fasta file using the tool `preprocessing/find_pams_in_reference/pam_pos_genome.py`, but for this tutorial, it's easier to use the pre-generated files. Make a new directory in your current directory titled 'hg19_pams'. Download `chr1_SpCas9_pam_sites_for.npy` and `chr1_SpCas9_pam_sites_rev.npy` to the directory 'hg19_pams':
+This section annotates variants that make, break or are near PAM sites. This part requires that you have downloaded the pre-computed locations of PAM sites for SpCas9 analyzed by AlleleAnalyzer (available [here](https://lighthouse.ucsf.edu/public_files_no_password/excisionFinderData_public/gRNA_tutorial_sample_data/sample_input/hg19_pams/)). Note that you can generate these files yourself for any genome for which you have a fasta file using the tool `preprocessing/find_pams_in_reference/pam_pos_genome.py`, but for this tutorial, it's easier to use the pre-generated files. Make a new directory in your current directory titled 'hg19_pams'. Download `chr1_SpCas9_pam_sites_for.npy` and `chr1_SpCas9_pam_sites_rev.npy` to the directory 'hg19_pams':
 ```bash
 mkdir hg19_pams
 
@@ -91,7 +91,7 @@ python3 ../AlleleAnalyzer/preprocessing/annotate_variants/annot_variants.py mfn2
 ```
 
 Here is a legend to the above command:
-`../ExcisionFinder/preprocessing/annotate_variants/annot_variants.py`: script name
+`../AlleleAnalyzer/preprocessing/annotate_variants/annot_variants.py`: script name
 
 `mfn2_wtc_hg19.h5`: File with explicit genotypes generated earlier
 
